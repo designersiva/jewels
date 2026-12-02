@@ -1,0 +1,6 @@
+{
+  "name": "New Madras Jewellers",
+  "description": "Heritage jewellery store in Dharavi, Mumbai. BIS 916 hallmarked gold, bridal collections, custom craftsmanship, live rates & WhatsApp enquiries.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
